@@ -1,0 +1,6 @@
+{
+  "name": "HomeTaste",
+  "description": "A modern, premium marketplace connecting food lovers with talented local home chefs for fresh, healthy, and authentic home-cooked meals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
